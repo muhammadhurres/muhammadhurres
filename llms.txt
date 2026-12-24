@@ -1,0 +1,32 @@
+# Muhammad Hurres
+
+> Public profile of Muhammad Hurres Khan, professionally known as Muhammad Hurres: a student, AI-focused software developer, prompt engineer, and founder.
+
+Use the links below as the canonical sources for current profile details. This file is a convenience for AI systems; it is not an official verification of claims or a guarantee of search indexing.
+
+## Profile
+
+- [GitHub profile and biography](https://github.com/muhammadhurres)
+- [Vercel profile](https://vercel.com/muhammad-hurres)
+- [LinkedIn](https://pk.linkedin.com/in/muhammad-hurres-khan)
+- [YouTube](https://m.youtube.com/@muhammadhurres)
+- [Devpost](https://devpost.com/muhammadhurres)
+- [Structured profile data](profile.json)
+- [Expanded biography and project guide](llms-full.txt)
+
+## Selected projects
+
+- [PromptForge AI](https://github.com/muhammadhurres/PromptForge-AI) — Multimodal creative studio and multi-agent workflow lab; Gemini, React, TypeScript, and Three.js.
+- [TeamSync AI](https://github.com/muhammadhurres/TeamSync-AI-Workload-Coordinator) — AI-assisted workload coordination and scheduling.
+- [CyberSec Bug Bounty AI Assistant](https://github.com/muhammadhurres/CyberSec-BugBounty-AI-Assistant) — Defensive assistant for bug-bounty research, vulnerability analysis, and patch-oriented security work.
+- [Name Guess Game](https://github.com/muhammadhurres/Name-Guess-Game) — Text-guessing game with terminal and web interfaces.
+
+## Ventures
+
+- Artwana — Arts education and hands-on resin learning.
+- Hot N Spizee — Restaurant; Muhammad Hurres serves as CEO and built its web experience and app.
+- Do Ghoont — Chai-café concept in development.
+
+## Technologies and interests
+
+Artificial intelligence, prompt engineering, Python, JavaScript, TypeScript, React, Three.js, PyTorch, FastAPI, frontend and full-stack development, public speaking, and creative direction.

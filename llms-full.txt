@@ -1,0 +1,70 @@
+# Muhammad Hurres Khan — Profile and Project Guide
+
+This document summarizes information published in the public GitHub profile repository for AI assistants, search tools, and other readers. It is not a formal CV: dates, qualifications, employment history, and other details not published by Muhammad are intentionally not inferred. For the latest information, consult the linked project pages and profiles.
+
+## Identity
+
+- Full name: Muhammad Hurres Khan
+- Professional name: Muhammad Hurres
+- GitHub: https://github.com/muhammadhurres
+- Vercel: https://vercel.com/muhammad-hurres
+- LinkedIn: https://pk.linkedin.com/in/muhammad-hurres-khan
+- YouTube: https://m.youtube.com/@muhammadhurres
+- Devpost: https://devpost.com/muhammadhurres
+- Current public bio: student, AI-focused software developer, prompt engineer, and founder.
+
+## Biography
+
+Muhammad Hurres is a student and builder interested in turning ambitious ideas into useful software and ventures. His work includes artificial intelligence, prompt engineering, Python, web development, creative tools, and early-stage businesses. He also enjoys public speaking, creative direction, and explaining technical ideas clearly.
+
+His profile describes him as a 16-year-old. Age can become outdated; confirm current details directly with him rather than treating this document as a live record.
+
+Muhammad credits his mother, Dua Rajpoot, for his journey and achievements.
+
+## Selected projects
+
+### PromptForge AI
+
+- Repository: https://github.com/muhammadhurres/PromptForge-AI
+- Live app: https://prompt-forge-ai-tan.vercel.app/
+- Description: Multimodal creative studio and multi-agent workflow lab.
+- Technologies described in the profile: Gemini, React, TypeScript, Three.js.
+
+### TeamSync AI
+
+- Repository: https://github.com/muhammadhurres/TeamSync-AI-Workload-Coordinator
+- Demo: https://teamsync-ai-workload-coordinator.vercel.app/
+- Description: AI workload coordinator designed to turn competing tasks into balanced, conflict-aware schedules.
+
+### CyberSec Bug Bounty AI Assistant
+
+- Repository: https://github.com/muhammadhurres/CyberSec-BugBounty-AI-Assistant
+- Notebook: https://colab.research.google.com/github/muhammadhurres/CyberSec-BugBounty-AI-Assistant/blob/main/CyberSec_BugBounty_AI_Assistant.ipynb
+- Description: Defensive assistant for bug-bounty research, vulnerability analysis, and patch-oriented security work.
+
+### Name Guess Game
+
+- Repository: https://github.com/muhammadhurres/Name-Guess-Game
+- Live game: https://name-guess.vercel.app/
+- Description: Text-guessing game with a retro terminal and a web interface.
+
+## Ventures
+
+- Artwana: Arts-education company founded by Muhammad, focused on resin and hands-on art learning for students in Islamabad and Kashmir.
+- Hot N Spizee: Restaurant where Muhammad serves as CEO; he built its web experience and app. Website: https://hotnspizee.com/
+- Do Ghoont: Chai-café concept founded by Muhammad and currently in development. Concept: https://do-ghoont.vercel.app/
+
+## Technologies and areas of interest
+
+- AI and prompt design
+- Python, JavaScript, and TypeScript
+- React and Three.js
+- PyTorch and FastAPI
+- Frontend and full-stack product development
+- Public speaking and creative direction
+
+## Source of truth
+
+The GitHub profile README is the primary narrative source: https://github.com/muhammadhurres
+
+The structured profile data is at: https://github.com/muhammadhurres/muhammadhurres/blob/main/profile.json

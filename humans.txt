@@ -1,0 +1,18 @@
+/* TEAM */
+Creator: Muhammad Hurres Khan
+Professional name: Muhammad Hurres
+Role: Student, AI-focused software developer, prompt engineer, founder
+Location: Not publicly disclosed
+GitHub: https://github.com/muhammadhurres
+Vercel: https://vercel.com/muhammad-hurres
+
+/* PROFILE */
+Focus: Artificial intelligence, prompt engineering, software development, and creative ventures
+Technologies: Python, JavaScript, TypeScript, React, Three.js, PyTorch, FastAPI
+Profile image: assets/muhammad-hurres-khan.jpg
+Machine-readable profile: profile.json
+AI-readable overview: llms.txt
+
+/* NOTES */
+This file is published in a GitHub repository, not at a website's root domain.
+It does not control search-engine crawling or guarantee indexing.

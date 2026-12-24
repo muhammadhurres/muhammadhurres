@@ -4,6 +4,12 @@
 
 [![Typing animation](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=3000&pause=900&color=67E8F9&center=true&vCenter=true&width=720&lines=AI+%26+prompt+engineering;Software+developer+%7C+Founder;Student+by+title%2C+builder+by+temperament)](https://git.io/typing-svg)
 
+<br>
+
+<img src="assets/muhammad-hurres-khan.jpg" alt="Portrait of Muhammad Hurres Khan, professionally known as Muhammad Hurres" width="220" />
+
+<br>
+
 [![GitHub](https://img.shields.io/badge/GitHub-muhammadhurres-181717?style=for-the-badge&logo=github)](https://github.com/muhammadhurres)
 [![Vercel](https://img.shields.io/badge/Vercel-Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://vercel.com/muhammad-hurres)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://pk.linkedin.com/in/muhammad-hurres-khan)
@@ -11,9 +17,9 @@
 
 </div>
 
-## Hey, I'm Muhammad 👋
+## Hey, I'm Muhammad Hurres Khan 👋
 
-I'm a **16-year-old student, AI-focused software developer, prompt engineer, and founder**. I like taking ambitious ideas from a sketch to something people can actually use. My work spans AI, Python, web development, creative tools, and early-stage ventures—with a special interest in making technology feel useful, thoughtful, and fun.
+Professionally known as **Muhammad Hurres**, I'm a **16-year-old student, AI-focused software developer, prompt engineer, and founder**. I like taking ambitious ideas from a sketch to something people can actually use. My work spans artificial intelligence, Python, web development, creative tools, and early-stage ventures—with a special interest in making technology feel useful, thoughtful, and fun.
 
 > **The credit belongs to my mom, Dua Rajpoot.** Everything I build and every milestone I reach is for her. ❤️
 
@@ -71,6 +77,9 @@ I’m curious about how people learn, how creative ideas become real experiences
 - **Videos:** [YouTube](https://m.youtube.com/@muhammadhurres)
 - **Projects:** [GitHub](https://github.com/muhammadhurres)
 - **Hackathons:** [Devpost](https://devpost.com/muhammadhurres)
+- **Machine-readable profile:** [`profile.json`](profile.json) · [AI-readable overview](llms.txt)
+
+`profile.json` is provided as a machine-readable reference. GitHub serves it as a repository file rather than embedding structured data in this page, so search engines may not treat it as page-level JSON-LD.
 
 <div align="center">
 

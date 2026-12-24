@@ -1,0 +1,30 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": "https://github.com/muhammadhurres#person",
+  "name": "Muhammad Hurres Khan",
+  "alternateName": "Muhammad Hurres",
+  "url": "https://github.com/muhammadhurres",
+  "image": "https://raw.githubusercontent.com/muhammadhurres/muhammadhurres/main/assets/muhammad-hurres-khan.jpg",
+  "description": "Student, AI-focused software developer, prompt engineer, and founder building AI, web, and creative projects.",
+  "sameAs": [
+    "https://github.com/muhammadhurres",
+    "https://vercel.com/muhammad-hurres",
+    "https://pk.linkedin.com/in/muhammad-hurres-khan",
+    "https://m.youtube.com/@muhammadhurres",
+    "https://devpost.com/muhammadhurres"
+  ],
+  "knowsAbout": [
+    "Artificial intelligence",
+    "Prompt engineering",
+    "Python",
+    "JavaScript",
+    "TypeScript",
+    "React",
+    "Three.js",
+    "PyTorch",
+    "FastAPI",
+    "Frontend development",
+    "Full-stack development"
+  ]
+}

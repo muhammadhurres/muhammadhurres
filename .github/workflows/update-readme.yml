@@ -1,0 +1,114 @@
+name: Check profile content
+
+on:
+  schedule:
+    - cron: "23 6 * * *"
+  workflow_dispatch:
+  push:
+    paths:
+      - "README.md"
+      - "llms*.txt"
+      - "profile.json"
+      - "humans.txt"
+      - "assets/**"
+      - ".github/workflows/update-readme.yml"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: profile-content-check
+  cancel-in-progress: true
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out profile files
+        uses: actions/checkout@v4
+
+      - name: Validate profile metadata and links
+        run: |
+          python3 - <<'PY'
+          import json
+          import re
+          import sys
+          import time
+          from pathlib import Path
+          from urllib.error import HTTPError, URLError
+          from urllib.request import Request, urlopen
+
+          errors = []
+          warnings = []
+
+          try:
+              profile = json.loads(Path("profile.json").read_text(encoding="utf-8"))
+          except (OSError, json.JSONDecodeError) as exc:
+              print(f"Invalid profile.json: {exc}")
+              sys.exit(1)
+
+          if profile.get("@context") != "https://schema.org":
+              errors.append("profile.json must use the Schema.org JSON-LD context")
+          if profile.get("@type") != "Person" or not profile.get("name"):
+              errors.append("profile.json must describe a named Person")
+          if not profile.get("sameAs"):
+              errors.append("profile.json must include at least one sameAs profile URL")
+
+          image = Path("assets/muhammad-hurres-khan.jpg")
+          if not image.is_file():
+              errors.append(f"Missing profile image: {image}")
+
+          sources = [Path("README.md"), Path("llms.txt"), Path("llms-full.txt")]
+          urls = set()
+          for source in sources:
+              if not source.is_file():
+                  errors.append(f"Missing profile document: {source}")
+                  continue
+              text = source.read_text(encoding="utf-8")
+              for target in re.findall(r"\]\(([^)]+)\)", text):
+                  local_target = target.split("#", 1)[0].split("?", 1)[0]
+                  if local_target and not re.match(r"^https?://", local_target):
+                      if not (source.parent / local_target).is_file():
+                          errors.append(f"Missing local link target in {source}: {local_target}")
+              for target in re.findall(r"src=[\"']([^\"']+)[\"']", text):
+                  if not re.match(r"^https?://", target) and not (source.parent / target).is_file():
+                      errors.append(f"Missing local image target in {source}: {target}")
+              urls.update(re.findall(r"https?://[^\s<>\"'\])]+", text))
+
+          urls.update(profile.get("sameAs", []))
+          if profile.get("image"):
+              urls.add(profile["image"])
+
+          for url in sorted(urls):
+              url = url.rstrip(".,;:")
+              request = Request(url, method="HEAD", headers={"User-Agent": "profile-content-check/1.0"})
+              for attempt in range(2):
+                  try:
+                      with urlopen(request, timeout=15) as response:
+                          status = response.status
+                      if status >= 400:
+                          errors.append(f"{status} {url}")
+                      break
+                  except HTTPError as exc:
+                      if exc.code in (403, 405, 429, 501):
+                          warnings.append(f"Could not verify (HTTP {exc.code}): {url}")
+                          break
+                      if attempt == 1:
+                          errors.append(f"HTTP {exc.code}: {url}")
+                      else:
+                          time.sleep(2)
+                  except (TimeoutError, URLError) as exc:
+                      if attempt == 1:
+                          warnings.append(f"Could not verify after retry: {url} ({exc})")
+                      else:
+                          time.sleep(2)
+
+          for message in warnings:
+              print(f"::warning::{message}")
+          for message in errors:
+              print(f"::error::{message}")
+
+          if errors:
+              sys.exit(1)
+          print(f"Validated profile metadata, image, and {len(urls)} unique links.")
+          PY
