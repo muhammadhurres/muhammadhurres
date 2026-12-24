@@ -25,7 +25,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Check out profile files
-        uses: actions/checkout@v7
+        uses: actions/checkout@v4
 
       - name: Validate profile metadata and links
         run: |
