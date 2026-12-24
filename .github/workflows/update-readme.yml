@@ -25,7 +25,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Check out profile files
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Validate profile metadata and links
         run: |
@@ -90,7 +90,21 @@ jobs:
                           errors.append(f"{status} {url}")
                       break
                   except HTTPError as exc:
-                      if exc.code in (403, 405, 429, 501):
+                      if exc.code in (405, 404, 501):
+                          try:
+                              get_request = Request(url, headers={"User-Agent": "profile-content-check/1.0"})
+                              with urlopen(get_request, timeout=15) as response:
+                                  if response.status >= 400:
+                                      errors.append(f"GET {response.status}: {url}")
+                          except HTTPError as get_exc:
+                              if get_exc.code in (403, 429):
+                                  warnings.append(f"Could not verify (GET HTTP {get_exc.code}): {url}")
+                              else:
+                                  errors.append(f"GET HTTP {get_exc.code}: {url}")
+                          except (TimeoutError, URLError) as get_exc:
+                              warnings.append(f"Could not verify with GET: {url} ({get_exc})")
+                          break
+                      if exc.code in (403, 429):
                           warnings.append(f"Could not verify (HTTP {exc.code}): {url}")
                           break
                       if attempt == 1:
