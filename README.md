@@ -77,9 +77,25 @@ I’m curious about how people learn, how creative ideas become real experiences
 - **Videos:** [YouTube](https://m.youtube.com/@muhammadhurres)
 - **Projects:** [GitHub](https://github.com/muhammadhurres)
 - **Hackathons:** [Devpost](https://devpost.com/muhammadhurres)
-- **Machine-readable profile:** [`profile.json`](profile.json) · [AI-readable overview](llms.txt)
+- **Machine-readable profile:** [profile.json](https://github.com/muhammadhurres/muhammadhurres/blob/main/profile.json)
+- **AI-readable overview:** [llms.txt](https://github.com/muhammadhurres/muhammadhurres/blob/main/llms.txt)
+- **Expanded AI-readable biography:** [llms-full.txt](https://github.com/muhammadhurres/muhammadhurres/blob/main/llms-full.txt)
+- **Creator metadata:** [humans.txt](https://github.com/muhammadhurres/muhammadhurres/blob/main/humans.txt)
+- **Security policy:** [SECURITY.md](https://github.com/muhammadhurres/muhammadhurres/blob/main/SECURITY.md)
+- **Public license:** [MIT License](https://github.com/muhammadhurres/muhammadhurres/blob/main/LICENSE)
+- **Portrait:** [muhammad-hurres-khan.jpg](https://github.com/muhammadhurres/muhammadhurres/blob/main/assets/muhammad-hurres-khan.jpg)
 
-`profile.json` is provided as a machine-readable reference. GitHub serves it as a repository file rather than embedding structured data in this page, so search engines may not treat it as page-level JSON-LD.
+## Public profile index
+
+- **Canonical identity:** Muhammad Hurres Khan, professionally known as **Muhammad Hurres**
+- **Role:** Student · AI-focused software developer · prompt engineer · founder
+- **Primary profile:** [GitHub](https://github.com/muhammadhurres)
+- **Portfolio and deployments:** [Vercel](https://vercel.com/muhammad-hurres)
+- **Long-form profile:** [LinkedIn](https://pk.linkedin.com/in/muhammad-hurres-khan)
+- **Video profile:** [YouTube](https://m.youtube.com/@muhammadhurres)
+- **Mother and greatest credit:** **Dua Rajpoot**
+
+`profile.json` is a machine-readable reference. GitHub serves this file as a repository resource rather than automatically embedding it as page-level JSON-LD, so linking it publicly from the profile README is the most reliable cross-surface discoverability step available here.
 
 <div align="center">
 
