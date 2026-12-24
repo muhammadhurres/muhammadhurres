@@ -1,32 +1,81 @@
-<h1 align="center">Muhammad Hurres Khan</h1>
-<p align="center"><strong>Professionally known as Muhammad Hurres</strong><br>
-AI and prompt engineering · software development · founder</p>
+<div align="center">
 
-<p align="center"><em>Student by title; builder by temperament.</em></p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,45:312e81,100:0891b2&height=220&section=header&text=Muhammad%20Hurres&fontSize=54&fontColor=ffffff&fontAlignY=38&desc=Building%20bright%20ideas%20into%20real%20things&descAlignY=60&descSize=17" alt="Animated banner: Muhammad Hurres — Building bright ideas into real things" width="100%" />
 
-I turn ambitious ideas into working products, thoughtful systems, and ventures with a point of view. My work moves between artificial intelligence, prompt engineering, cybersecurity-aware development, Python, and frontend-to-full-stack software. I care about more than making something run: I want it to be useful, distinctive, and clear enough that people remember why it exists.
+[![Typing animation](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=3000&pause=900&color=67E8F9&center=true&vCenter=true&width=720&lines=AI+%26+prompt+engineering;Software+developer+%7C+Founder;Student+by+title%2C+builder+by+temperament)](https://git.io/typing-svg)
 
-I am a student, prompt engineer, AI-focused software developer, full-stack builder, public speaker, and content creator. I bring conviction to the first draft, curiosity to the hard problems, and the discipline to keep improving the work after the novelty wears off.
+[![GitHub](https://img.shields.io/badge/GitHub-muhammadhurres-181717?style=for-the-badge&logo=github)](https://github.com/muhammadhurres)
+[![Vercel](https://img.shields.io/badge/Vercel-Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://vercel.com/muhammad-hurres)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://pk.linkedin.com/in/muhammad-hurres-khan)
+[![YouTube](https://img.shields.io/badge/YouTube-Watch-FF0000?style=for-the-badge&logo=youtube)](https://m.youtube.com/@muhammadhurres)
 
-## Selected work
+</div>
 
-- **[PromptForge AI](https://github.com/muhammadhurres/PromptForge-AI)** — A multimodal creative studio and multi-agent workflow lab, built around Gemini, React, TypeScript, and Three.js. [Open the live app](https://prompt-forge-ai-tan.vercel.app/).
-- **[TeamSync AI](https://github.com/muhammadhurres/TeamSync-AI-Workload-Coordinator)** — An AI workload coordinator designed to turn competing tasks into balanced, conflict-aware schedules. [Explore the demo](https://teamsync-ai-workload-coordinator.vercel.app/).
-- **[CyberSec Bug Bounty AI Assistant](https://github.com/muhammadhurres/CyberSec-BugBounty-AI-Assistant)** — A defensive AI assistant for bug-bounty research, vulnerability analysis, and patch-oriented security work. [Open the project notebook](https://colab.research.google.com/github/muhammadhurres/CyberSec-BugBounty-AI-Assistant/blob/main/CyberSec_BugBounty_AI_Assistant.ipynb).
-- **[Name Guess Game](https://github.com/muhammadhurres/Name-Guess-Game)** — A text-guessing game with two contrasting interfaces: a retro terminal and a cozy web experience. [Play it](https://name-guess.vercel.app/).
+## Hey, I'm Muhammad 👋
 
-## Ventures
+I'm a **16-year-old student, AI-focused software developer, prompt engineer, and founder**. I like taking ambitious ideas from a sketch to something people can actually use. My work spans AI, Python, web development, creative tools, and early-stage ventures—with a special interest in making technology feel useful, thoughtful, and fun.
+
+> **The credit belongs to my mom, Dua Rajpoot.** Everything I build and every milestone I reach is for her. ❤️
+
+## ✨ A few things I've built
+
+| Project | What it is |
+| --- | --- |
+| [**PromptForge AI**](https://github.com/muhammadhurres/PromptForge-AI) · [Live app ↗](https://prompt-forge-ai-tan.vercel.app/) | A multimodal creative studio and multi-agent workflow lab built with Gemini, React, TypeScript, and Three.js. |
+| [**TeamSync AI**](https://github.com/muhammadhurres/TeamSync-AI-Workload-Coordinator) · [Try the demo ↗](https://teamsync-ai-workload-coordinator.vercel.app/) | An AI workload coordinator designed to turn competing tasks into balanced, conflict-aware schedules. |
+| [**CyberSec Bug Bounty AI Assistant**](https://github.com/muhammadhurres/CyberSec-BugBounty-AI-Assistant) · [Notebook ↗](https://colab.research.google.com/github/muhammadhurres/CyberSec-BugBounty-AI-Assistant/blob/main/CyberSec_BugBounty_AI_Assistant.ipynb) | A defensive assistant for bug-bounty research, vulnerability analysis, and patch-oriented security work. |
+| [**Name Guess Game**](https://github.com/muhammadhurres/Name-Guess-Game) · [Play ↗](https://name-guess.vercel.app/) | A text-guessing game with both a retro terminal and a cozy web experience. |
+
+## 🚀 Ventures
 
 - **Artwana** — An arts-education company I founded, bringing resin and hands-on art learning to students in Islamabad and Kashmir.
-- **Hot N Spizee** — A restaurant where I serve as CEO; I built its web experience and app. [Visit the website](https://hotnspizee.com/).
-- **Do Ghoont** — A chai-café concept I founded, currently in development. [Explore the concept](https://do-ghoont.vercel.app/).
+- **Hot N Spizee** — A restaurant where I serve as CEO; I built its web experience and app. [Visit the website ↗](https://hotnspizee.com/)
+- **Do Ghoont** — A chai-café concept I founded, currently in development. [Explore ↗](https://do-ghoont.vercel.app/)
 
-## What I build with
+## 🧰 Things I work with
 
-AI systems and prompt design · Python · JavaScript · TypeScript · React · Three.js · PyTorch · FastAPI · Gradio · frontend and full-stack product development
+<div align="center">
 
-I also care about public speaking, creative direction, and making technical ideas legible to people beyond the codebase.
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=111827)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Three.js](https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![AI](https://img.shields.io/badge/AI%20%26%20Prompt%20Design-7C3AED?style=for-the-badge)
 
-## Find me
+</div>
 
-[GitHub](https://github.com/muhammadhurres) · [LinkedIn](https://pk.linkedin.com/in/muhammad-hurres-khan) · [YouTube](https://m.youtube.com/@muhammadhurres) · [Devpost](https://devpost.com/muhammadhurres)
+I also enjoy public speaking, creative direction, and making technical ideas clear to people beyond the codebase.
+
+## 📊 GitHub at a glance
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=muhammadhurres&show_icons=true&hide_border=true&rank_icon=github&theme=tokyonight" alt="Muhammad's GitHub statistics" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=muhammadhurres&layout=compact&hide_border=true&theme=tokyonight" alt="Most-used programming languages" />
+
+<img src="https://streak-stats.demolab.com?user=muhammadhurres&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+
+</div>
+
+## 🌱 Beyond the code
+
+I’m curious about how people learn, how creative ideas become real experiences, and how technology can help teams do better work. I’m always learning, building, and looking for the next interesting problem.
+
+## 🤝 Find me around the web
+
+- **Portfolio & deployments:** [Vercel](https://vercel.com/muhammad-hurres)
+- **Professional profile:** [LinkedIn](https://pk.linkedin.com/in/muhammad-hurres-khan)
+- **Videos:** [YouTube](https://m.youtube.com/@muhammadhurres)
+- **Projects:** [GitHub](https://github.com/muhammadhurres)
+- **Hackathons:** [Devpost](https://devpost.com/muhammadhurres)
+
+<div align="center">
+
+*Thanks for stopping by — keep learning, keep building, and make something that matters.*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0891b2,50:312e81,100:0f172a&height=110&section=footer" alt="Decorative animated footer wave" width="100%" />
+
+</div>
